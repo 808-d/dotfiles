@@ -16,5 +16,8 @@
 
     # Python
     ruff
+
+    # nix
+    nixfmt
   ];
 }
